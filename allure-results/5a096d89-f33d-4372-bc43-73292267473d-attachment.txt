@@ -1,0 +1,1 @@
+⚠️ Faltam cabeçalhos de segurança: x-frame-options

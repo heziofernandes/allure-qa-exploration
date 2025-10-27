@@ -1,0 +1,77 @@
+🌐 Acessando a página principal...
+⚡ Tempo de carregamento: 5809ms
+🔍 Verificando título da página...
+🧩 Verificando header e footer...
+🧩 Header visível: true
+🧩 Footer visível: true
+🔗 Verificando links importantes...
+Links encontrados: [
+  '\n    Accept\n  ',
+  '\n\t\t\tSkip to content\t\t',
+  '\n\t\t\t\t\t\t\t\t\t\t\t\t\t',
+  '',
+  '',
+  '',
+  '\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t',
+  'Our Advantage',
+  'Why Allure Security?',
+  'Impact of Brand Impersonation',
+  'Hired Takedown Service or DIY',
+  'Solutions',
+  'Spoof Websites',
+  'Social Media Impersonation',
+  'Spoof Mobile Apps',
+  'Universal Domain Blocking',
+  'Dark Web Monitoring',
+  'Industries',
+  'Community & Regional Banks',
+  'Credit Unions',
+  'Investment Firms',
+  'Knowledge Center',
+  'Blogs',
+  'What is Brand Protection?',
+  'Current Impersonation Threats',
+  'Brand Impersonation Anatomy',
+  'How to Remove Impersonations',
+  'Lifecycle of a Scam',
+  'Company',
+  'Events',
+  'About Us',
+  'Leadership Team',
+  'Open Positions',
+  "\n\t\t\t\t\tI'M UNDER ATTACK\t\t\t\t",
+  '\n\t\t\t\t\t\t\tchris\t\t\t\t\t\t',
+  'Request a Demo',
+  'Explore Services\t\t\t\t\t\n\t\t\t\t',
+  '\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\tREAD NOW\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t',
+  '\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\tREAD NOW\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t',
+  '29 Ratings ',
+  '\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\tLearn More\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t',
+  '\n' +
+    '                                                        \n' +
+    '                                                                Detect\n' +
+    '                            \n' +
+    '                        ',
+  '\n' +
+    '                                                        \n' +
+    '                                                                Defuse\n' +
+    '                            \n' +
+    '                        ',
+  '\n' +
+    '                                                        \n' +
+    '                                                                Destroy\n' +
+    '                            \n' +
+    '                        ',
+  'About Allure Security',
+  'Company News',
+  'Careers',
+  'Contact Allure Security',
+  'Our Services',
+  'I Am Under Attack',
+  'Privacy Policy',
+  'Case Studies',
+  '\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t(877) 669-8883\n\t\t\t\t\t\t\t\t\t\t\t',
+  '\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t',
+  ''
+]
+📸 Screenshot salva em report/homepage-final.png

@@ -1,0 +1,165 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: This website stores cookies on your computer. These cookies are used to collect information about how you interact with our website and allow us to remember you. We use this information in order to improve and customize your browsing experience and for analytics and metrics about our visitors both on this website and other media. To find out more about the cookies we use, see our Privacy Policy.
+    - button "Accept" [ref=e7] [cursor=pointer]
+  - link "Skip to content" [ref=e8] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e10]:
+    - generic [ref=e11]:
+      - link [ref=e15] [cursor=pointer]:
+        - /url: javascript:void(0);
+        - img [ref=e17]
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link [ref=e25] [cursor=pointer]:
+            - /url: https://alluresecurity.com/contact-us/
+          - generic [ref=e28]: Contact Us
+        - listitem [ref=e30]:
+          - link [ref=e31] [cursor=pointer]:
+            - /url: https://alluresecurity.com/association-partners/
+          - generic [ref=e34]: Association Partners
+        - listitem [ref=e36]:
+          - link [ref=e37] [cursor=pointer]:
+            - /url: http://app.alluresecurity.com
+          - generic [ref=e38]:
+            - img [ref=e40]
+            - generic [ref=e43]: Log In
+    - generic [ref=e44]:
+      - link "Allure Security Horizontal Logo in Purple" [ref=e48] [cursor=pointer]:
+        - /url: https://alluresecurity.com/
+        - img "Allure Security Horizontal Logo in Purple" [ref=e49]
+      - navigation [ref=e53]:
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - link "Our Advantage " [ref=e57] [cursor=pointer]:
+              - /url: "#"
+              - text: Our Advantage
+              - generic [ref=e58]: 
+          - listitem [ref=e59]:
+            - link "Solutions " [ref=e60] [cursor=pointer]:
+              - /url: "#"
+              - text: Solutions
+              - generic [ref=e61]: 
+          - listitem [ref=e62]:
+            - link "Industries " [ref=e63] [cursor=pointer]:
+              - /url: "#"
+              - text: Industries
+              - generic [ref=e64]: 
+          - listitem [ref=e65]:
+            - link "Knowledge Center " [ref=e66] [cursor=pointer]:
+              - /url: "#"
+              - text: Knowledge Center
+              - generic [ref=e67]: 
+          - listitem [ref=e68]:
+            - link "Company " [ref=e69] [cursor=pointer]:
+              - /url: "#"
+              - text: Company
+              - generic [ref=e70]: 
+      - link "I'M UNDER ATTACK" [ref=e76] [cursor=pointer]:
+        - /url: https://alluresecurity.com/im-under-attack/
+  - generic [ref=e82]:
+    - group "1 / 1" [ref=e89]:
+      - generic [ref=e91]:
+        - generic [ref=e92]: WE STOP THREATS. YOU STOP FRAUD.
+        - heading "Detect, defuse and destroy scams in minutes with Allure Security’s Scam Defense Platform™" [level=1] [ref=e93]
+        - generic [ref=e94]:
+          - button "Request a Demo" [ref=e96] [cursor=pointer]
+          - button "Explore Services" [ref=e98] [cursor=pointer]:
+            - text: Explore Services
+            - generic [ref=e100]: 
+    - generic [ref=e106]:
+      - generic [ref=e111]:
+        - generic [ref=e112]: NEW
+        - text: Brand Impersonation Threat Reports
+      - generic [ref=e118]:
+        - heading "WHITE PAPER" [level=6] [ref=e121]
+        - heading "Community and Regional Banks" [level=5] [ref=e124]
+        - button "READ NOW" [ref=e128] [cursor=pointer]:
+          - generic [ref=e129]:
+            - img [ref=e131]
+            - generic [ref=e133]: READ NOW
+      - generic [ref=e139]:
+        - heading "WHITE PAPER" [level=6] [ref=e142]
+        - heading "Credit Unions" [level=5] [ref=e145]
+        - button "READ NOW" [ref=e149] [cursor=pointer]:
+          - generic [ref=e150]:
+            - img [ref=e152]
+            - generic [ref=e154]: READ NOW
+    - generic [ref=e159]:
+      - generic [ref=e163]: WHY ALLURE SECURITY
+      - heading "Scammer's don't wait. Why should your protection." [level=2] [ref=e166]:
+        - generic [ref=e167]:
+          - text: Scammer's don't wait.
+          - text: Why should your protection.
+      - paragraph [ref=e170]:
+        - generic [ref=e171]: Our AI-powered detection, elite threat response, and patented deception technology stops phishing, impersonation, and scam sites before they exploit customers. We don’t just find and remove threats. We eliminate them at the source and prevent them from coming back. Whether you’re a small, mid-sized or global enterprise, we deliver full visibility, rapid action, and lasting protection.
+      - button "Learn More" [ref=e175] [cursor=pointer]:
+        - generic [ref=e176]:
+          - generic [ref=e178]: 
+          - generic [ref=e179]: Learn More
+  - contentinfo [ref=e191]:
+    - generic [ref=e196]:
+      - generic [ref=e198]:
+        - generic [ref=e200]:
+          - generic [ref=e204]: Company
+          - list [ref=e207]:
+            - listitem [ref=e208]:
+              - link "About Allure Security" [ref=e209] [cursor=pointer]:
+                - /url: https://alluresecurity.com/about-allure-security/
+            - listitem [ref=e210]:
+              - link "Company News" [ref=e211] [cursor=pointer]:
+                - /url: /news
+            - listitem [ref=e212]:
+              - link "Careers" [ref=e213] [cursor=pointer]:
+                - /url: /open-positions-at-allure-security
+            - listitem [ref=e214]:
+              - link "Contact Allure Security" [ref=e215] [cursor=pointer]:
+                - /url: https://alluresecurity.com/contact-us/
+            - listitem [ref=e216]:
+              - link "Our Services" [ref=e217] [cursor=pointer]:
+                - /url: https://alluresecurity.com/online-brand-protection-as-a-service/
+        - generic [ref=e219]:
+          - generic [ref=e223]: Quick Links
+          - list [ref=e226]:
+            - listitem [ref=e227]:
+              - link "I Am Under Attack" [ref=e228] [cursor=pointer]:
+                - /url: https://alluresecurity.com/im-under-attack/
+            - listitem [ref=e229]:
+              - link "Privacy Policy" [ref=e230] [cursor=pointer]:
+                - /url: https://alluresecurity.com/privacy-policy/
+            - listitem [ref=e231]:
+              - link "Case Studies" [ref=e232] [cursor=pointer]:
+                - /url: https://alluresecurity.com/case-study/
+        - generic [ref=e234]:
+          - generic [ref=e238]: Get in Touch
+          - generic [ref=e240]:
+            - generic [ref=e247]:
+              - text: Allure Security Technology Inc
+              - text: "Box #1038"
+              - text: 544 Straits Turnpike STE 3
+              - text: Watertown, CT 06795
+            - group [ref=e248]:
+              - group "Message actions" [ref=e249]
+          - list [ref=e253]:
+            - listitem [ref=e254]:
+              - link "(877) 669-8883" [ref=e255] [cursor=pointer]:
+                - /url: tel:+123456890
+                - generic [ref=e257]: 
+                - generic [ref=e258]: (877) 669-8883
+        - generic [ref=e260]:
+          - generic [ref=e264]: Follow Us
+          - list [ref=e268]:
+            - listitem [ref=e269]:
+              - link "" [ref=e270] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/alluresecurity
+                - generic [ref=e271]: 
+      - generic [ref=e282]:
+        - text: © 2025 Allure Security Technology
+        - generic:
+          - link:
+            - /url: https://www.themezaa.com/
+  - generic [ref=e287]: desktop
+```
